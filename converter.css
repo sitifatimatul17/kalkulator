@@ -1,0 +1,102 @@
+body {
+  background: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+  padding: 25px;
+  margin: 0;
+}
+
+.panel {
+  width: 520px;
+  margin: auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #dcdcdc;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  background: #000;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-right: 15px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.back-btn:hover {
+  opacity: 0.8;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #000;
+}
+
+h2 {
+  color: #222;
+  margin-bottom: 5px;
+  font-size: 18px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+input,
+select {
+  padding: 9px;
+  width: 150px;
+  border: 1px solid #cfcfcf;
+  background: #fff;
+  color: #000;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.result {
+  background: #f5f5f5;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #d2d2d2;
+  min-width: 95px;
+  text-align: center;
+}
+
+.output {
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e1e1e1;
+  margin-top: 12px;
+  white-space: pre-wrap;
+  font-size: 14px;
+  color: #333;
+}
+
+.divider {
+  height: 1px;
+  background: #e3e3e3;
+  margin: 25px 0;
+}
+
+/* Mata Uang */
+.currency-box {
+  margin-top: 10px;
+}
+
+.output small {
+  color: #666;
+}

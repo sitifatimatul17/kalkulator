@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter</title>
+    <link rel="stylesheet" href="converter.css">
+</head>
+<body>
+
+<div class="panel">
+
+    <div class="panel-header">
+        <a href="kalkulator.html" class="back-btn">← Kembali</a>
+        <h1 class="title">Converter</h1>
+    </div>
+
+    <!-- SUHU -->
+    <h2>Suhu</h2>
+    <div class="row">
+        <input type="number" id="tempInput" value="0">
+        <select id="tempUnit">
+            <option value="c">Celsius (°C)</option>
+            <option value="f">Fahrenheit (°F)</option>
+            <option value="k">Kelvin (K)</option>
+        </select>
+        <div class="result" id="tempResult">= 0°C</div>
+    </div>
+    <pre class="output" id="tempDetail"></pre>
+
+    <div class="divider"></div>
+
+    <!-- PANJANG -->
+    <h2>Panjang</h2>
+    <div class="row">
+        <input type="number" id="lenInput" value="1">
+        <select id="lenUnit">
+            <option value="m">Meter (m)</option>
+            <option value="cm">Centimeter (cm)</option>
+            <option value="km">Kilometer (km)</option>
+            <option value="ft">Feet (ft)</option>
+            <option value="inch">Inch (in)</option>
+        </select>
+        <div class="result" id="lenResult">= 1.00 m</div>
+    </div>
+    <pre class="output" id="lenDetail"></pre>
+
+    <div class="divider"></div>
+
+    <!-- BERAT -->
+    <h2>Berat</h2>
+    <div class="row">
+        <input type="number" id="weightInput" value="1">
+        <select id="weightUnit">
+            <option value="kg">Kilogram (kg)</option>
+            <option value="g">Gram (g)</option>
+            <option value="lb">Pound (lb)</option>
+        </select>
+        <div class="result" id="weightResult">= 1.00 kg</div>
+    </div>
+    <pre class="output" id="weightDetail"></pre>
+
+
+
+    
+</div>
+
+<script src="converter.js"></script>
+</body>
+</html>

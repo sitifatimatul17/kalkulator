@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #d7d7d7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 340px;
+  background: #1b1b1b;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+}
+
+.top-menu {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.top-menu button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #2c2c2c;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.top-menu .active {
+  background: #444;
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  background: #111;
+  color: #fff;
+  border: none;
+  outline: none;
+  text-align: right;
+  font-size: 28px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.buttons button {
+  height: 65px; /* 🔥 bikin semua tombol ukurannya SAMA */
+  padding: 0;
+  font-size: 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+button:active {
+  opacity: 0.6;
+}
+
+.gray {
+  background: #c3c3c3;
+}
+
+.orange {
+  background: #ffb84d;
+}
+
+.equal {
+  background: #4caf50;
+  color: white;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.more-btn {
+  background: #999;
+}
+
+/* POPUP BACKGROUND */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+/* POPUP BOX */
+.popup-box {
+  background: #1e1e1e;
+  padding: 20px;
+  width: 300px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+.popup-box h2 {
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.sci-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.sci-grid button {
+  background: #3b3b3b;
+  color: white;
+  padding: 12px 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sci-grid button:active {
+  opacity: 0.7;
+}
+
+.close-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #ff4d4d;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
